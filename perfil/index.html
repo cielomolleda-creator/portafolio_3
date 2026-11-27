@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio personal</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <a href="#inicio" class="volver-arriba" aria-label="Volver arriba">↑</a>
+
+    <!-- CABECERA: barra de navegación -->
+    <header class="cabecera">
+        <div class="contenedor barra">
+            <a href="#inicio" class="logo">Cielo Molleda</a>
+
+            <nav class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#formacion">Formación</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <button type="button" id="btn-modo" class="btn-modo">Modo oscuro</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BLOQUE 1: PRESENTACIÓN -->
+        <section class="hero" id="inicio">
+            <div class="contenedor hero-grid">
+
+                <img src="imagen/perfilee.jpg" alt="Fotografía de Cielo Molleda" class="foto">
+
+                <div class="hero-texto">
+                    <p class="eyebrow">Mi portafolio personal</p>
+                    <h1>Cielo Alejandra Molleda Martinez</h1>
+                    <p class="rol">Estudiante de Ingeniería de Software con Inteligencia Artificial</p>
+                    <p class="saludo" id="saludo"></p>
+
+                    <p>
+                        Soy una persona responsable, creativa y perseverante con mis metas.
+                        Actualmente estudio en SENATI y me interesa aprender sobre el mundo de
+                        la programación, la tecnología y la inteligencia artificial. Me gusta
+                        adquirir nuevos conocimientos y desarrollar mis habilidades para
+                        crecer personal y profesionalmente.
+                    </p>
+
+                    <!-- Párrafo extra que empieza oculto -->
+                    <p class="extra oculto" id="texto-extra">
+                        Fuera de clases me gusta practicar lo que aprendo creando páginas web
+                        y pequeños programas en Python. Mi meta es especializarme en
+                        inteligencia artificial y ciberseguridad para construir tecnología
+                        útil y segura.
+                    </p>
+
+                    <div class="acciones">
+                        <button type="button" id="leer-mas" class="boton">Leer más</button>
+                        <a href="#habilidades" class="boton boton-secundario">Conoce mis habilidades</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BLOQUE 2: HABILIDADES -->
+        <section class="bloque" id="habilidades">
+            <div class="contenedor">
+
+                <div class="encabezado">
+                    <p class="eyebrow">Lo que sé hacer</p>
+                    <h2>Mis habilidades</h2>
+                    <p>
+                        Estas son algunas de las habilidades y conocimientos que estoy
+                        desarrollando durante mi formación.
+                    </p>
+                </div>
+
+                <div class="grid grid-2">
+
+                    <article class="panel">
+                        <h3>Habilidades técnicas</h3>
+                        <p>Conocimientos básicos e introductorios que sigo ampliando.</p>
+                        <ul class="etiquetas">
+                            <li>Python</li>
+                            <li>Lógica de programación</li>
+                            <li>HTML y CSS</li>
+                            <li>Desarrollo web</li>
+                            <li>Ciberseguridad</li>
+                            <li>Redes</li>
+                        </ul>
+                    </article>
+
+                    <article class="panel">
+                        <h3>Habilidades personales</h3>
+                        <p>Las cualidades con las que trabajo y aprendo cada día.</p>
+                        <ul class="etiquetas">
+                            <li>Responsabilidad</li>
+                            <li>Creatividad</li>
+                            <li>Organización</li>
+                            <li>Trabajo en equipo</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 3: SERVICIOS -->
+        <section class="bloque bloque-alt" id="servicios">
+            <div class="contenedor">
+
+                <div class="encabezado">
+                    <p class="eyebrow">Cómo puedo aportar</p>
+                    <h2>Mis servicios</h2>
+                    <p>
+                        Estas son algunas áreas en las que puedo aplicar y seguir
+                        desarrollando mis conocimientos.
+                    </p>
+                </div>
+
+                <div class="grid grid-4">
+
+                    <article class="panel servicio">
+                        <h3>Programación</h3>
+                        <p>Conocimientos básicos de Python y lógica de programación.</p>
+                    </article>
+
+                    <article class="panel servicio">
+                        <h3>Diseño web</h3>
+                        <p>Creación de páginas utilizando HTML y CSS.</p>
+                    </article>
+
+                    <article class="panel servicio">
+                        <h3>Ciberseguridad</h3>
+                        <p>Conocimientos introductorios de seguridad digital.</p>
+                    </article>
+
+                    <article class="panel servicio">
+                        <h3>Inteligencia artificial</h3>
+                        <p>Interés por aprender sobre nuevas herramientas de IA.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 4: FORMACIÓN -->
+        <section class="bloque" id="formacion">
+            <div class="contenedor">
+
+                <div class="encabezado">
+                    <p class="eyebrow">Mi recorrido</p>
+                    <h2>Formación académica</h2>
+                    <p>Mis estudios, cursos y certificados.</p>
+                </div>
+
+                <div class="grid grid-2">
+
+                    <article class="panel">
+                        <h3>Mis estudios</h3>
+
+                        <ol class="linea-tiempo">
+                            <li>
+                                <span class="anio">2026</span>
+                                <strong>Ingeniería de Software con Inteligencia Artificial</strong>
+                                <span class="institucion">SENATI</span>
+                            </li>
+                            <li>
+                                <span class="anio">2025</span>
+                                <strong>Educación secundaria completa</strong>
+                                <span class="institucion">I.E. Brígida Silva de Ochoa</span>
+                            </li>
+                        </ol>
+                    </article>
+
+                    <article class="panel">
+                        <h3>Mis cursos y certificados</h3>
+
+                        <ul class="lista-certs">
+                            <li>Fundamentos de Python 1</li>
+                            <li>Fundamentos de Python 2</li>
+                            <li>Conciencia Digital</li>
+                            <li>Introducción a la Ciberseguridad</li>
+                            <li>Introducción al Internet de las Cosas</li>
+                            <li>Exploración de Redes con Cisco Packet Tracer</li>
+                            <li>Introducción a la IA Moderna</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 5: PROYECTOS -->
+        <section class="bloque bloque-alt" id="proyectos">
+            <div class="contenedor">
+
+                <div class="encabezado">
+                    <p class="eyebrow">Lo que he creado</p>
+                    <h2>Proyectos</h2>
+                    <p>Trabajos que realicé durante mi aprendizaje.</p>
+                </div>
+
+                <div class="grid grid-3">
+
+                    <article class="panel proyecto">
+                        <img src="imagen/proyecto1.jpg.jpeg" alt="Página de un restaurante">
+                        <div class="proyecto-cuerpo">
+                            <h3>Restaurante Siete sopas</h3>
+                            <p>Página informativa con carta y contacto.</p>
+                        </div>
+                    </article>
+
+                    <article class="panel proyecto">
+                        <img src="imagen/proyecto2.jpg.jpeg" alt="Catálogo de una tienda de ropa deportiva">
+                        <div class="proyecto-cuerpo">
+                            <h3>Tienda de Ropa Deportiva</h3>
+                            <p>Catálogo de productos con tarjetas.</p>
+                        </div>
+                    </article>
+
+                    <article class="panel proyecto">
+                        <img src="imagen/proyecto3.jpg.jpeg" alt="Portafolio personal">
+                        <div class="proyecto-cuerpo">
+                            <h3>Mi portafolio</h3>
+                            <p>Este sitio, construido en el curso.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 6: CONTACTO -->
+        <section class="bloque" id="contacto">
+            <div class="contenedor">
+
+                <div class="encabezado">
+                    <p class="eyebrow">Hablemos</p>
+                    <h2>Contacto</h2>
+                    <p>
+                        Para más información sobre mi portafolio personal, puedes completar el
+                        siguiente formulario.
+                    </p>
+                </div>
+
+                <form class="panel formulario">
+
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5"
+                        placeholder="Escribe tu mensaje aquí..."></textarea>
+
+                    <button type="submit" class="boton">Enviar mensaje</button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>© <span id="anio">2026</span> - Mi portafolio personal</p>
+        
+        </div>
+    </footer>
+
+    <script src="java/script.js"></script>
+
+</body>
+</html>
